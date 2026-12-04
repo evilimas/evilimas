@@ -13,7 +13,7 @@ I'm currently learning more about **React Native** ,mobile development and **Ast
 ## 🧑‍💻 About Me
 
 - 🔭 Working on personal projects and improving my development skills
-- 🌱 Currently learning **React Native**, **Astro**
+- 🌱 Currently learning AI Engineering
 - 💻 Mainly interested in **Frontend and Full-Stack Development**
 - 🧩 I enjoy solving problems and figuring out how things work
 - 🚀 Interested in improving both my frontend and backend skills
